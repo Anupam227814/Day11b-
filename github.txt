@@ -7,3 +7,16 @@ git config user.email "anupampathak@2593gmail.com"
 git remote add origin https://github.com/Anupam227814/Day11b-.git
 
 git config --list
+
+git add.
+git commit -m"First  File 
+
+git branch -m main 
+git push -u origin
+
+after  first successfull push,.,
+
+git add .
+git status
+git commit -m "new mwssage
+
