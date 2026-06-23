@@ -1,0 +1,9 @@
+git init
+git status 
+
+git config user.name "anupam"
+git config user.email "anupampathak@2593gmail.com"
+
+git remote add origin https://github.com/Anupam227814/Day11b-.git
+
+git config --list
